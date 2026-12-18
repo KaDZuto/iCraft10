@@ -1,7 +1,7 @@
 # iCraft10 (Pojav iOS 10)
 
 Private R&D repository for running Minecraft Java Edition 1.4.7 on old
-devices, plus the The Witcher port.
+devices.
 
 ## Targets
 
@@ -24,8 +24,6 @@ place, jump, sneak, inventory and gamepad support. The current focus is:
    API 16 using the Android backend in AlexiusBuilder10.
 4. **Rust path** — native Rust client for Minecraft 1.4.7 (protocol 51)
    without JVM/PojavLauncher; keep the existing control layout.
-5. **The Witcher** — a full port to iOS 10 and Android 4.1+, with Russian
-   UI/voice only and a 500–600 MB size budget.
 
 The detailed task list is in [task.md](task.md). It is mirrored in
 `AlexiusBuilder10/task.md`.
@@ -61,10 +59,9 @@ then, the iOS prototype is the reference implementation of the touch UI.
 
 ## Rules
 
-- No game assets, Minecraft jars, Witcher data, keys, tokens, keystores or
-  built IPAs/APKs in git. See `.gitignore`.
-- The user supplies their own legal game copies. The Witcher port starts
-  only after the user provides a GOG copy; it is never distributed.
+- No game assets, Minecraft jars, keys, tokens, keystores or built IPAs/APKs
+  in git. See `.gitignore`.
+- The user supplies their own legal Minecraft copy.
 - Keep the repository private.
 
 ## License

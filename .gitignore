@@ -12,7 +12,6 @@ DerivedData/
 # Game data supplied by the user (never commit)
 game-data/
 minecraft/
-witcher/
 *.jar
 *.bundle
 
