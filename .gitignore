@@ -1,0 +1,57 @@
+# Local build artifacts
+build/
+Payload/
+*.ipa
+*.apk
+*.aab
+*.obb
+*.app/
+*.dSYM/
+DerivedData/
+
+# Game data supplied by the user (never commit)
+game-data/
+minecraft/
+witcher/
+*.jar
+*.bundle
+
+# Secrets and signing
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+keystore.properties
+secrets.h
+
+# Toolchain / SDK (installed by AlexiusBuilder10)
+toolchain/
+sdks/
+target/
+
+# Dependencies and caches
+node_modules/
+__pycache__/
+*.py[cod]
+.gradle/
+.gradle-cache/
+*.o
+*.a
+*.so
+*.dylib
+
+# Crash logs and profiling output
+*.ips
+*.crash
+*.trace
+*.log
+
+# Editors and OS files
+.DS_Store
+*.swp
+.idea/
+.vscode/

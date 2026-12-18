@@ -1,0 +1,6 @@
+[build]
+app_name = "iCraft10"
+bundle_id = "com.alexius.icraft10.prototype"
+target = "arm64-apple-ios10.0"
+minimum_ios = "10.0"
+linker_flags = ["-framework", "GameController"]
