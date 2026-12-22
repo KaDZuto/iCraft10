@@ -39,7 +39,7 @@ iCraft10/
 │   ├── entitlements.plist
 │   └── README.md
 ├── .gitignore
-└── LICENSE                  # GPL-3.0
+└── LICENSE                  # MITNC-1.0
 ```
 
 ## Build
@@ -66,4 +66,4 @@ then, the iOS prototype is the reference implementation of the touch UI.
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE). See [LICENSE](LICENSE).
